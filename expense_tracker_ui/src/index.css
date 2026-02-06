@@ -1,0 +1,154 @@
+/* Global reset */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #DDE5D1; /* Tea green */
+  color: #2c3e50;
+}
+
+/* Header */
+.header {
+  background-color: #9CAF88; /* Sage green */
+  padding: 20px 0;
+  text-align: center;
+}
+
+/* App title */
+.header h1 {
+  margin: 0;
+  color: #1f2d1f;
+  font-size: 28px;
+}
+
+/* Navigation tabs */
+.nav-tabs {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.nav-tabs a {
+  text-decoration: none;
+  color: #1f2d1f;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+/* Hover effect */
+.nav-tabs a:hover {
+  background-color: #DDE5D1;
+}
+
+/* Active tab (later with NavLink) */
+.active-tab {
+  background-color: #DDE5D1;
+}
+
+/* Page content area */
+.page-content {
+  padding: 25px;
+}
+
+/*styles for homePage*/
+/* White card */
+.card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 22px;
+}
+
+/* Summary section */
+.summary-card {
+  text-align: center;
+}
+
+.summary-box-container {
+  display: flex;
+  justify-content: space-evenly;
+  margin-bottom: 15px;
+}
+
+.summary-box {
+  border: 2px solid #9CAF88;
+  border-radius: 10px;
+  width: 140px;
+  padding: 12px 0;
+}
+
+.summary-title {
+  margin: 0;
+  font-weight: bold;
+  color: #2f3e2f;
+}
+
+.summary-amount {
+  margin-top: 6px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Balance */
+.balance-text {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+/* Transactions */
+.transaction-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.transaction-row:last-child {
+  border-bottom: none;
+}
+
+.amount-text {
+  font-weight: bold;
+}
+
+.date-text {
+  font-size: 12px;
+  color: gray;
+}
+
+/*styles for addExpense*/
+.expense-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.expense-form label {
+  font-weight: bold;
+}
+
+.expense-form input,
+.expense-form select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.primary-btn {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #9CAF88;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/*for allExpenses*/
+.month-filter {
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}

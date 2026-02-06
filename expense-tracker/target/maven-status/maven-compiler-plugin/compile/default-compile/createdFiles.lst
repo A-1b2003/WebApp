@@ -1,0 +1,4 @@
+com\expensetracker\ExpenseController.class
+com\expensetracker\ExpenseTrackerApplication.class
+com\expensetracker\Expense.class
+com\expensetracker\ExpenseRepository.class
